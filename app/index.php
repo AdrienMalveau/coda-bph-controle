@@ -6,6 +6,20 @@ $page = new HTMLPage('Le jeu des allumettes');
 
 // À vous de jouer : le jeu se construit ici.
 
+const ALLULETTE_INITIAL = 21;
+
+function tirage(int $choice, int $nbr_allumette = ALLULETTE_INITIAL): int {
+
+    switch ($choice) {
+        case "1":
+        case "2":
+        case "3":
+            break;
+        default:
+            echo "error";
+    }
+};
+
 $html =<<<HTML
 <!DOCTYPE html>
 <html lang="en">
@@ -35,7 +49,7 @@ $html =<<<HTML
     <div>
         <label for="button">A vous de jouer !</label>
         <div>
-            <button>tirer 1 allumettes</button>
+            <input type="button" id="button_1" value="1">
         </div>
         <div>
             <button>tirer 2 allumettes</button>
